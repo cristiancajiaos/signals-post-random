@@ -1,1 +1,13 @@
-<p>layout works!</p>
+<p>Post Value: {{postValue()}}</p>
+
+<hr/>
+
+<h1>{{post().title}}</h1>
+<p>{{post().body}}</p>
+<p>ID: {{post().id}}, User ID: {{post().userId}}</p>
+
+<hr/>
+
+<button class="btn btn-primary" (click)="updateRandomPost()">
+  Update Random Post
+</button>
